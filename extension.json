@@ -732,6 +732,9 @@
 				"bs-bookshelf-books-overview-page-book-action-unwatch-text",
 				"bs-bookshelf-books-overview-page-book-watched",
 				"bs-bookshelf-books-overview-page-book-unwatched"
+			],
+			"dependencies": [
+				"mediawiki.jqueryMsg"
 			]
 		},
 		"ext.bluespice.object.bookpdf": {
