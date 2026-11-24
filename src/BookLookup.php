@@ -155,7 +155,7 @@ class BookLookup {
 			'bs_books',
 			'book_id',
 			[
-				'book_namespace' => $title->getNamespace(),
+				'book_namespace' => (string)$title->getNamespace(),
 				'book_title' => $title->getDBKey()
 			],
 			__METHOD__,
@@ -209,7 +209,7 @@ class BookLookup {
 	 */
 	public function getBookInfo( Title $title ): ?BookInfo {
 		return $this->bookInfoFromConds( [
-			'book_namespace' => $title->getNamespace(),
+			'book_namespace' => (string)$title->getNamespace(),
 			'book_title' => $title->getDBKey()
 		] );
 	}

@@ -198,7 +198,7 @@ class BookActions implements MultiContentSaveHook, PageDeleteCompleteHook, PageM
 		$db->update(
 			'bs_books',
 			[
-				'book_namespace' => $newBook->getNamespace(),
+				'book_namespace' => (string)$newBook->getNamespace(),
 				'book_title' => $newBook->getDBkey(),
 			],
 			[ 'book_id' => $oldBookInfo->getId() ],
@@ -215,7 +215,7 @@ class BookActions implements MultiContentSaveHook, PageDeleteCompleteHook, PageM
 		$db->insert(
 			'bs_books',
 			[
-				'book_namespace' => $newBook->getNamespace(),
+				'book_namespace' => (string)$newBook->getNamespace(),
 				'book_title' => $newBook->getDBkey(),
 				'book_name' => $newBook->getText(),
 				'book_type' => 'public'
@@ -329,7 +329,7 @@ class BookActions implements MultiContentSaveHook, PageDeleteCompleteHook, PageM
 		$status = $db->insert(
 			'bs_books',
 			[
-				'book_namespace' => $book->getNamespace(),
+				'book_namespace' => (string)$book->getNamespace(),
 				'book_title' => $book->getDBKey(),
 				'book_name' => $book->getText(),
 				'book_type' => 'public',

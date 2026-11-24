@@ -142,7 +142,7 @@ class RebuildBooks extends LoggedUpdateMaintenance {
 			$this->db->insert(
 				'bs_books',
 				[
-					'book_namespace' => $book->getNamespace(),
+					'book_namespace' => (string)$book->getNamespace(),
 					'book_title' => $book->getDBkey(),
 					'book_name' => $book->getText(),
 					'book_type' => 'public'
@@ -177,7 +177,7 @@ class RebuildBooks extends LoggedUpdateMaintenance {
 				'bs_books',
 				'book_id',
 				[
-					'book_namespace' => $book->getNamespace(),
+					'book_namespace' => (string)$book->getNamespace(),
 					'book_title' => $book->getDBkey()
 				],
 				__METHOD__
@@ -273,7 +273,7 @@ class RebuildBooks extends LoggedUpdateMaintenance {
 				'bs_books',
 				'book_id',
 				[
-					'book_namespace' => $book->getNamespace(),
+					'book_namespace' => (string)$book->getNamespace(),
 					'book_title' => $book->getDBkey()
 				],
 				__METHOD__
@@ -291,7 +291,7 @@ class RebuildBooks extends LoggedUpdateMaintenance {
 						'bs_book_chapters',
 						[
 							'chapter_book_id' => $bookId,
-							'chapter_namespace' => $chapter->getNamespace(),
+							'chapter_namespace' => (string)$chapter->getNamespace(),
 							'chapter_title' => $chapter->getTitle(),
 							'chapter_name' => $chapter->getName(),
 							'chapter_number' => $chapter->getNumber(),

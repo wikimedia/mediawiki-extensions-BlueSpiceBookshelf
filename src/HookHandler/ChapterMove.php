@@ -46,7 +46,7 @@ class ChapterMove implements PageMoveCompleteHook {
 			$db->update(
 				'bs_book_chapters',
 				[
-					'chapter_namespace' => $newPageName->getNamespace(),
+					'chapter_namespace' => (string)$newPageName->getNamespace(),
 					'chapter_title' => $newPageName->getDBKey(),
 					'chapter_name' => $label
 				],
@@ -66,7 +66,7 @@ class ChapterMove implements PageMoveCompleteHook {
 			'bs_book_chapters',
 			'*',
 			[
-				'chapter_namespace' => $pageName->getNamespace(),
+				'chapter_namespace' => (string)$pageName->getNamespace(),
 				'chapter_title' => $pageName->getDBKey()
 			],
 			__METHOD__

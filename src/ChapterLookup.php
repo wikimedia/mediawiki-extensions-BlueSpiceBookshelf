@@ -104,7 +104,7 @@ class ChapterLookup {
 			'bs_books',
 			'book_id',
 			[
-				'book_namespace' => $title->getNamespace(),
+				'book_namespace' => (string)$title->getNamespace(),
 				'book_title' => $title->getDBKey()
 			],
 			__METHOD__
@@ -151,7 +151,7 @@ class ChapterLookup {
 			->from( 'bs_book_chapters', 'bc' )
 			->join( 'bs_book_chapters', 'bc', [ 'b.book_id = bc.chapter_book_id' ] )
 			->where( [
-				'b.book_namespace' => $bookTitle->getNamespace(),
+				'b.book_namespace' => (string)$bookTitle->getNamespace(),
 				'b.book_title' => $bookTitle->getDBKey(),
 				'bc.chapter_namespace IS NOT NULL'
 			] )
@@ -187,7 +187,7 @@ class ChapterLookup {
 			->table( 'bs_books', 'b' )
 			->table( 'bs_book_chapters', 'bc' )
 			->where( [
-				'b.book_namespace' => $bookTitle->getNamespace(),
+				'b.book_namespace' => (string)$bookTitle->getNamespace(),
 				'b.book_title' => $bookTitle->getDBKey(),
 			] )
 			->join( 'bs_book_chapters', 'bc', [ 'b.book_id = bc.chapter_book_id' ] )
@@ -209,7 +209,7 @@ class ChapterLookup {
 			'bs_books',
 			'book_id',
 			[
-				'book_namespace' => $book->getNamespace(),
+				'book_namespace' => (string)$book->getNamespace(),
 				'book_title' => $book->getDBKey(),
 			],
 			__METHOD__
@@ -224,7 +224,7 @@ class ChapterLookup {
 			'*',
 			[
 				'chapter_book_id' => $bookID,
-				'chapter_namespace' => $title->getNamespace(),
+				'chapter_namespace' => (string)$title->getNamespace(),
 				'chapter_title' => $title->getDBKey(),
 			],
 			__METHOD__
@@ -275,7 +275,7 @@ class ChapterLookup {
 			'bs_books',
 			'book_id',
 			[
-				'book_namespace' => $book->getNamespace(),
+				'book_namespace' => (string)$book->getNamespace(),
 				'book_title' => $book->getDBKey(),
 			],
 			__METHOD__

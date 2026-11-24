@@ -81,7 +81,7 @@ class ChapterUpdater {
 			$res = $dbw->insert(
 				'bs_book_chapters',
 				[
-					'chapter_namespace' => $chapter->getNamespace(),
+					'chapter_namespace' => (string)$chapter->getNamespace(),
 					'chapter_title' => $chapter->getTitle(),
 					'chapter_name' => $chapter->getName(),
 					'chapter_number' => $chapter->getNumber(),

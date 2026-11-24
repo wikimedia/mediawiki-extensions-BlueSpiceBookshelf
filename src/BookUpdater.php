@@ -73,7 +73,7 @@ class BookUpdater {
 		$res = $dbw->insert(
 			'bs_books',
 			[
-				'book_namespace' => $bookData->getNamespace(),
+				'book_namespace' => (string)$bookData->getNamespace(),
 				'book_title' => $bookData->getTitle(),
 				'book_name' => $bookData->getName(),
 				'book_type' => $bookData->getType(),
