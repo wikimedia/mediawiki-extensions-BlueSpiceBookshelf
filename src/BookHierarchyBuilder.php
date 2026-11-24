@@ -13,7 +13,7 @@ class BookHierarchyBuilder {
 		for ( $index = 0; $index < count( $chapters ); $index++ ) {
 			if ( $this->getLevel( $chapters[$index] ) === 1 ) {
 				$item = [
-					'chapter_namespace' => $chapters[$index]->getNamespace(),
+					'chapter_namespace' => (string)$chapters[$index]->getNamespace(),
 					'chapter_title' => $chapters[$index]->getTitle(),
 					'chapter_name' => $chapters[$index]->getName(),
 					'chapter_number' => $chapters[$index]->getNumber(),
@@ -57,7 +57,7 @@ class BookHierarchyBuilder {
 		for ( $index = $idx + 1; $index < count( $chapters ); $index++ ) {
 			if ( $this->isChildOf( $parent, $chapters[$index] ) ) {
 				$item = [
-					'chapter_namespace' => $chapters[$index]->getNamespace(),
+					'chapter_namespace' => (string)$chapters[$index]->getNamespace(),
 					'chapter_title' => $chapters[$index]->getTitle(),
 					'chapter_name' => $chapters[$index]->getName(),
 					'chapter_number' => $chapters[$index]->getNumber(),
