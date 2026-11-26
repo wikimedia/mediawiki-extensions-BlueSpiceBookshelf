@@ -8,7 +8,8 @@ ext.bookshelf.ui.data.tree.AddChapterAction = function ( cfg ) {
 		icon: 'add',
 		label: mw.msg( 'bs-bookshelf-add-chapter-btn-label' ),
 		invisibleLabel: true,
-		classes: [ 'create-subpage-item' ]
+		classes: [ 'create-subpage-item' ],
+		requiredRight: 'createpage'
 	}, cfg || {} );
 
 	ext.bookshelf.ui.data.tree.AddChapterAction.parent.call( this, cfg );
