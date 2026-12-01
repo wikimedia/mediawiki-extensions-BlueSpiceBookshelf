@@ -3,6 +3,7 @@
 		"authors": [
 			"Arielyurusova",
 			"Kly",
+			"LowensteinYang",
 			"Weather Top Wizard",
 			"Winston Sung",
 			"沈澄心"
@@ -106,7 +107,7 @@
 	"bs-books-overview-page-book-action-edit-title": "編輯書籍「$1」",
 	"bs-books-overview-page-book-action-delete-text": "刪除",
 	"bs-books-overview-page-book-action-delete-title": "刪除書籍「$1」",
-	"bs-books-overview-page-book-action-view-text": "章節",
+	"bs-books-overview-page-book-action-view-text": "檢視章節",
 	"bs-books-overview-page-book-action-view-title": "檢視$1的章節",
 	"bs-books-overview-page-book-search-placeholder": "查找書籍",
 	"bs-books-overview-page-bookshelf-empty-text": "目前還沒有書籍。來立即建立第一本！",
