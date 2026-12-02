@@ -99,6 +99,7 @@
 	"bs-books-overview-page-book-action-edit-title": "Uredi knjigo $1",
 	"bs-books-overview-page-book-action-delete-text": "Izbriši",
 	"bs-books-overview-page-book-action-delete-title": "Izbriši knjigo $1",
+	"bs-books-overview-page-book-action-view-text": "Ogled poglavij",
 	"bs-books-overview-page-book-search-placeholder": "Poiščite knjigo",
 	"bs-bookshelf-chapter-plain-text-label": "Naslov besedilnega poglavja",
 	"bs-bookshelf-chapter-plain-text-label-edit": "Dodajanje novega naslova poglavja",
@@ -112,6 +113,5 @@
 	"bs-bookshelf-metadata-widget-checkbox-title": "Izbira lastnosti $1",
 	"bs-bookshelf-metadata-dlg-title": "Urejanje metapodatkov",
 	"bs-bookshelf-metadata-dlg-action-save-label": "Shrani",
-	"bs-bookshelf-massadd-dlg-save-action-label": "Dodaj",
-	"bs-books-overview-page-book-action-view-text": "Ogled poglavij"
+	"bs-bookshelf-massadd-dlg-save-action-label": "Dodaj"
 }
