@@ -113,7 +113,7 @@
 	"bs-books-overview-page-book-action-edit-text": "편집",
 	"bs-books-overview-page-book-action-edit-title": "책 $1 편집",
 	"bs-books-overview-page-book-action-delete-title": "책 $1 삭제",
-	"bs-books-overview-page-book-action-view-text": "챕터",
+	"bs-books-overview-page-book-action-view-text": "챕터 보기",
 	"bs-books-overview-page-book-action-view-title": "$1의 챕터 보기",
 	"bs-books-overview-page-book-search-placeholder": "책 찾기",
 	"bs-books-overview-page-aria-live-filtered-rows": "({{PLURAL:$1|책 1권|책 $1권}}) 찾음",
