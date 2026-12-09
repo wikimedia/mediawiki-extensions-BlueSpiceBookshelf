@@ -48,7 +48,7 @@ class Export implements IBooksOverviewAction {
 	 * @return array
 	 */
 	public function getIconClasses(): array {
-		return [ 'bi-file-earmark-pdf-fill' ];
+		return [ 'bi-bs-export' ];
 	}
 
 	/**
