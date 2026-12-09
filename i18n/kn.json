@@ -4,10 +4,10 @@
 			"Srf123"
 		]
 	},
-	"bs-books-overview-page-book-action-view-text": "ಅಧ್ಯಾಯಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
-	"bs-bookshelf-ve-bookmeta-attr-title-label": "ಶೀರ್ಷಿಕೆ",
-	"bs-bookshelf-ve-bookmeta-attr-version-label": "ಆವೃತ್ತಿ",
 	"bs-bookshelf-book-grid-title": "ಪುಸ್ತಕಗಳು",
 	"bs-bookshelf-mainlinks-label": "ಪುಸ್ತಕಗಳು",
-	"bs-bookshelf-ve-bookshelf-attr-book-label": "ಪುಸ್ತಕ"
+	"bs-bookshelf-ve-bookmeta-attr-title-label": "ಶೀರ್ಷಿಕೆ",
+	"bs-bookshelf-ve-bookmeta-attr-version-label": "ಆವೃತ್ತಿ",
+	"bs-bookshelf-ve-bookshelf-attr-book-label": "ಪುಸ್ತಕ",
+	"bs-books-overview-page-book-action-view-text": "ಅಧ್ಯಾಯಗಳನ್ನು ವೀಕ್ಷಿಸಿ"
 }
