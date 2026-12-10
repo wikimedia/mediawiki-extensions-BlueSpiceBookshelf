@@ -274,15 +274,9 @@
 	"callback": "BlueSpice\\Bookshelf\\Extension::onRegistration",
 	"APIModules": {
 		"bs-bookshelf-store": "ApiBookshelfStore",
-		"bs-bookshelf-bookstore": "ApiBookshelfBookStore",
-		"bs-bookshelf-manage": "ApiBookshelfManage",
-		"bs-bookshelf-page-collection-store": "ApiBookshelfPageCollectionStore",
 		"bs-bookshelf-mass-add-page-store": "ApiBookshelfMassAddPageStore",
 		"bs-book-chapters-store": "BlueSpice\\Bookshelf\\Api\\Store\\ApiBookChaptersStore",
 		"bs-books-overview-store": "BlueSpice\\Bookshelf\\Api\\Store\\ApiBooksOverviewStore"
-	},
-	"APIListModules": {
-		"bsbookshelf": "ApiQueryBookshelf"
 	},
 	"MessagesDirs": {
 		"BlueSpiceBookshelf": [
@@ -316,12 +310,8 @@
 	"AutoloadClasses": {
 		"PageHierarchyProvider": "includes/PageHierarchyProvider.php",
 		"DynamicPageHierarchyProvider": "includes/DynamicPageHierarchyProvider.php",
-		"ApiQueryBookshelf": "includes/api/ApiQueryBookshelf.php",
 		"ApiBookshelfStore": "includes/api/ApiBookshelfStore.php",
-		"ApiBookshelfBookStore": "includes/api/ApiBookshelfBookStore.php",
 		"ConvertContentModel": "maintenance/ConvertContentModel.php",
-		"ApiBookshelfManage": "includes/api/ApiBookshelfManage.php",
-		"ApiBookshelfPageCollectionStore": "includes/api/ApiBookshelfPageCollectionStore.php",
 		"ApiBookshelfMassAddPageStore": "includes/api/ApiBookshelfMassAddPageStore.php",
 		"RebuildBooks": "maintenance/RebuildBooks.php",
 		"ConvertUserBooksToPlaintext": "maintenance/ConvertUserBooksToPlaintext.php",
