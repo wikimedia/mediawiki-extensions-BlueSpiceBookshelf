@@ -30,7 +30,6 @@
 	"bs-bookshelfui-dlg-copy-target-namespace-qtip": "All pages to the book will be copied to this namespace. Links will be adapted.",
 	"bs-bookshelfui-grouping-template-books": "({{PLURAL:$1|One book|$1 books}})",
 	"bs-bookshelfui-book-type": "Type of the book",
-	"apihelp-bs-bookshelf-manage-summary": "Provides tasks for book manipulation.",
 	"bs-bookshelfui-dlg-choosecategory-label": "Category",
 	"bs-bookshelfui-dlg-type-label": "Source",
 	"bs-bookshelfui-dlg-addmass-title": "Mass add",
@@ -44,10 +43,6 @@
 	"bs-bookshelfui-intro": "Here you can see all available books. To add a new book, go to [[Special:Bookmanager|book manager]].",
 	"bs-bookshelfui-book-title-link-edit": "Edit book",
 	"bs-bookshelfui-book-title-link-edit-text": "Edit book",
-	"bs-bookshelfui-bookmanager-deletion-reason": "Deleted by BookManager",
-	"bs-bookshelfui-bookmanager-deletion-error-pageid": "The provided article could not be found.",
-	"bs-bookshelfui-bookmanager-deletion-error-permission": "You do not have sufficient permissions to perform this action.",
-	"bs-bookshelfui-bookmanager-deletion-error-unkown": "An unknown error has occured. Please contact your administrator.",
 	"bs-bookshelfui-bookmetatag-title": "Title",
 	"bs-bookshelfui-bookmetatag-subtitle": "Subtitle",
 	"bs-bookshelfui-bookmetatag-author1": "Author 1",
@@ -56,7 +51,6 @@
 	"bs-bookshelfui-bookmetatag-docummenttype": "Document type",
 	"bs-bookshelfui-bookmetatag-department": "Department",
 	"bs-bookshelfui-bookmetatag-version": "Version",
-	"apihelp-bs-bookshelf-page-collection-store-summary": "Provides a collection of pages that can be added en masse into a book.",
 	"apihelp-bs-bookshelf-mass-add-page-store-summary": "Provides pages that can be added en masse into a book.",
 	"right-bookshelfbookmanager-viewspecialpage": "Access the special page [[Special:BookshelfBookManager]]",
 	"action-bookshelfbookmanager-viewspecialpage": "access the special page [[Special:BookshelfBookManager]]",
@@ -77,5 +71,4 @@
 	"bs-bookshelfui-panel-navigation-aria-desc": "Book navigation as tree structure",
 	"bs-bookshelfui-bookmetatag-bookshelf": "Bookshelf",
 	"bs-bookshelfui-bookmetatag-bookshelfimage": "Bookshelf Image"
-
 }
