@@ -26,7 +26,6 @@
 	"bs-bookshelf-add-to-book-label-book": "کتاب",
 	"bs-bookshelf-add-to-book-label-alias": "نام مستعار",
 	"bs-bookshelf-add-to-book-added": "صفحه به کتاب «$1» افزوده شد.",
-	"apihelp-bs-bookshelf-bookstore-param-book": "کتابی را مشخص می‌کند که فهرست فصل‌های آن باید فراهم آید.",
 	"bs-bookshelf-setting-path-feature": "کتاب",
 	"bs-bookshelf-empty-selection": "چیزی انتخاب نشده است",
 	"bs-bookshelf-pref-titledisplaytext-help": "به جای نام صفحه، عنوان کتاب از ناوبری را به‌عنوان عنوان صفحه نمایش می‌دهد.",
