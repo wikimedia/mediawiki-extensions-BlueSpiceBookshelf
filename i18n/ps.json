@@ -212,5 +212,8 @@
 	"bs-bookshelf-panel-book-navigation-text": "کتاب گرځښت",
 	"bs-bookshelf-panel-book-navigation-title": "کتاب گرځښت ته ستنېدل",
 	"bs-bookshelf-panel-book-navigation-aria-label": "کتاب گرځښت ته ستنېدل",
-	"bs-bookshelf-panel-book-navigation-aria-desc": "کتاب چلند له کتاب څپرکو سره"
+	"bs-bookshelf-panel-book-navigation-aria-desc": "کتاب چلند له کتاب څپرکو سره",
+	"bs-bookshelf-add-chapter-btn-label": "نوی څېرمه‌څپركی جوړ کړئ",
+	"bs-bookshelf-book-select-widget-btn-title": "کتاب بدل کړئ",
+	"bs-bookshelf-book-select-widget-btn-aria-label": "کتاب بدل کړئ"
 }
